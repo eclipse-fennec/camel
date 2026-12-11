@@ -39,7 +39,7 @@ Bundle-Developers: \
 dimcBaselining: false
 mavenCentral: true
 github-project: camel
-base-version: 1.0.0
+base-version: 0.1.0
 
 # Maven Central Group-Id
 # For Geckoprojects the groupid must start with org.geckoprojects
